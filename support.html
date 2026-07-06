@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scriptly — Support</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 720px; margin: 0 auto; padding: 40px 20px; color: #1a1a2e;
+    }
+    @media (prefers-color-scheme: dark) { body { background: #14141c; color: #e8e8ef; } a { color: #7aa2ff; } }
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    .muted { color: #6b6b7b; font-size: 0.9rem; }
+    .lead { font-size: 1.05rem; }
+    details { margin: 0.6rem 0; padding: 0.4rem 0; border-bottom: 1px solid rgba(128,128,128,0.2); }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { margin: 0.5rem 0 0; }
+    code { background: rgba(128,128,128,0.15); padding: 1px 5px; border-radius: 4px; }
+    .cta { display: inline-block; margin-top: 0.5rem; padding: 10px 18px; background: #2f4fe6;
+           color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; }
+    footer { margin-top: 3rem; border-top: 1px solid rgba(128,128,128,0.25); padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Scriptly Support</h1>
+  <p class="lead">
+    Scriptly helps you automate your Mac without writing code. Pick a template, fill in a few
+    blanks, and copy a ready-to-run AppleScript. Below are answers to common questions — if you're
+    still stuck, email us and we'll help.
+  </p>
+  <p><a class="cta" href="mailto:support@scriptly.app">Email support</a></p>
+  <!-- CONFIRM support@scriptly.app BEFORE PUBLISHING -->
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Pick a template from the sidebar or search.</li>
+    <li>Fill in the fields (a folder, an email address, a number, etc.).</li>
+    <li>Click <strong>Copy Script</strong>.</li>
+    <li>Follow the "How to install" steps shown with each template — usually: paste into Script
+      Editor (in <code>/Applications/Utilities</code>) and press ▶ Run.</li>
+  </ol>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>Does Scriptly run the scripts for me?</summary>
+    <p>No. For your safety and to stay within Apple's sandbox rules, Scriptly only generates the
+      script text and copies it to your clipboard. You run it yourself in Script Editor, so you're
+      always in full control of what happens on your Mac.</p>
+  </details>
+
+  <details>
+    <summary>The first time I run a script, macOS asks for permission. Is that normal?</summary>
+    <p>Yes. When a script controls another app (Mail, Calendar, Finder, etc.) or accesses folders,
+      macOS asks you to allow it the first time. This is a standard macOS security prompt — allow it
+      to let the automation work.</p>
+  </details>
+
+  <details>
+    <summary>How do I make an automation run automatically or on a schedule?</summary>
+    <p>Each template's "How to install" section tells you the best method — for example attaching it
+      as a Folder Action, saving it as an app and adding it to Login Items, or triggering it from a
+      repeating Calendar event. Follow the steps shown for that specific template.</p>
+  </details>
+
+  <details>
+    <summary>What's the difference between the free version and Pro?</summary>
+    <p>The free version lets you use a few templates each month. A one-time Pro purchase unlocks all
+      100 templates with no monthly limit, forever — including any new templates we add.</p>
+  </details>
+
+  <details>
+    <summary>I bought Pro but it's not showing. How do I restore it?</summary>
+    <p>Open <strong>Scriptly ▸ Settings ▸ Purchase</strong> and click <strong>Restore Purchase</strong>.
+      Make sure you're signed in to the App Store with the same Apple ID you used to buy Pro. If it
+      still doesn't appear, email us.</p>
+  </details>
+
+  <details>
+    <summary>A template that controls Slack, GitHub, or Notion asks for a token or webhook. Why?</summary>
+    <p>Those services require your own credentials to accept an automated request. Scriptly puts the
+      credential straight into the generated script on your Mac — it's never sent to us. Follow the
+      linked service's documentation to create a token or webhook, then paste it into the field.</p>
+  </details>
+
+  <details>
+    <summary>A template didn't work as expected.</summary>
+    <p>Automations depend on your specific setup (account names, folder paths, installed apps). Check
+      that the values you entered match your system, and that any app the script controls is
+      installed. If it still doesn't work, email us the template name and what happened and we'll
+      take a look.</p>
+  </details>
+
+  <details>
+    <summary>What macOS versions are supported?</summary>
+    <p>Scriptly runs on macOS 13 Ventura and later.</p>
+  </details>
+
+  <h2>Still need help?</h2>
+  <p>
+    Email <a href="mailto:support@scriptly.app">support@scriptly.app</a> with your macOS version and
+    the template you were using, and we'll get back to you.
+  </p>
+
+  <footer class="muted">
+    <p>© 2026 Luke Welch, trading as Scriptly · <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
